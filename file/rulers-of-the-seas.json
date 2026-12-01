@@ -1,7 +1,7 @@
 {
   "slug": "rulers-of-the-seas",
   "notion_id": 55,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 1,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/rulers-of-the-seas/rulers-of-the-seas.mp4",
     "duree_s": 73.0
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "⚓ Who ruled the seas, by combat fleet tonnage — 1865 → 2011.\n\nFor 77 years the Royal Navy stays on top: an island empire lived or died by its sea lanes, and Britain built its fleet to outweigh its next rivals combined. That ends in 1942, when American shipyards outbuild everyone in wartime, and by 1945 the US fleet tops 11 million tonnes 🇺🇸 It never gives the lead back: in 2011 it still weighs five times Russia's, the next navy on the list.\n\n📊 Data: B. Crisher & M. Souva, Power at Sea: A Naval Power Dataset, 1865–2011 (Harvard Dataverse, CC0). Russia is shown as the USSR for 1922–1991; German navies are merged into a single Germany line.\n\n#navy #royalnavy #usnavy #history #dataviz #militaryhistory #warships #seapower",
+  "post_at": "2026-12-02T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-11-24T08:49:20+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-01T08:13:58+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-01T08:13:58+00:00"
     }
   ]
 }
