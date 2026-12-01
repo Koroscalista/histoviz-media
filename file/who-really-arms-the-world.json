@@ -1,7 +1,7 @@
 {
   "slug": "who-really-arms-the-world",
   "notion_id": 299,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 2,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/who-really-arms-the-world/who-really-arms-the-world.mp4",
     "duree_s": 30.0
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "⚔️ Who really arms the world, exports of major weapons — 1992 → 2025.\n\nThe United States leads almost every year, so watch the number two. Russia, living off Soviet factories and Cold War clients, catches America in 2002 and again in 2013. Then its orders dry up, and once the war in Ukraine begins its industry works for its own front: by 2025 France, Israel and South Korea all export more. Meanwhile the world total reaches 34 billion TIV in 2025, the highest in the series. More weapons are crossing borders than at any time since the Cold War ended.\n\n📊 Data: SIPRI Arms Transfers Database, via World Bank Open Data (MS.MIL.XPRT.KD), CC BY 4.0. Values are SIPRI trend-indicator values (TIV): they measure the volume of weapons transferred, not their sale price. Soviet exports before 1992 are not in the series.\n\n#armstrade #weapons #sipri #history #dataviz #geopolitics #russia #usa",
+  "post_at": "2026-12-05T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,15 @@
     {
       "statut": "produit",
       "at": "2026-11-24T08:50:25+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-01T08:13:58+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-01T08:13:58+00:00"
     }
-  ]
+  ],
+  "origine": "evergreen"
 }

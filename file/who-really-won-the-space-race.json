@@ -1,7 +1,7 @@
 {
   "slug": "who-really-won-the-space-race",
   "notion_id": 298,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 1,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/who-really-won-the-space-race/who-really-won-the-space-race.mp4",
     "duree_s": 47.566016
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🚀 Who really won the space race, counting successful orbital launches — 1957 → 2025.\n\nThe Moon went to America, but the launch count went to the Soviets. The US leads through the 1960s; in 1971 the USSR passes it and pulls away, putting cheap, short-lived satellites into orbit at an industrial pace 🛰️ When the Soviet Union ends in 1991 its tally freezes at 2,215 (Russia starts a count of its own), and for 34 years nobody catches it. Only the SpaceX boom brings the US close: 2,023 by 2025, 192 short.\n\n📊 Data: Jonathan McDowell, GCAT — General Catalog of Artificial Space Objects (planet4589.org/space/gcat), CC BY 4.0. Each launch is credited to the state of the launch agency; the USSR (to 1991) and Russia are counted separately, and France includes Arianespace.\n\n#spacerace #space #ussr #nasa #spacex #history #dataviz #rockets",
+  "post_at": "2026-12-07T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,15 @@
     {
       "statut": "produit",
       "at": "2026-11-24T08:53:37+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-01T08:13:58+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-01T08:13:58+00:00"
     }
-  ]
+  ],
+  "origine": "evergreen"
 }
