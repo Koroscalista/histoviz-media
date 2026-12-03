@@ -1,20 +1,24 @@
 {
   "slug": "czechia-rail-gtfs",
   "notion_id": 281,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 3,
   "format": "filler",
   "type": "flux",
   "media": {
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/czechia-rail-gtfs/czechia-rail-gtfs.mp4",
-    "duree_s": 30.0
+    "duree_s": 30
   },
   "caption": "🚆 One day of trains in Czechia — Thursday 15 October 2026.\n\n9,038 trains across more than 2,400 stations, from Pendolino and RegioJet to the smallest branch lines. Peak: 673 trains on the move at 07:15.\n\n📊 Data: CIS JŘ national timetable, GTFS by spojenka.cz. Train categories inferred from line names. Each train follows the real track (rail network © OpenHistoricalMap); positions interpolated between stops.\n🌍 Relief: AWS Terrain Tiles · Natural Earth.\n\n#czechia #czechrepublic #ceskedrahy #trains #railway #dataviz #maps #transport",
   "post_at": "2026-12-03T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18139808956818965",
+    "permalink": "https://www.instagram.com/reel/DgfvcTSsz4M/",
+    "published_at": "2026-12-03T18:10:52.129Z"
+  },
   "historique": [
     {
       "statut": "produit",
@@ -43,6 +47,10 @@
       "statut": "programmé",
       "note": "caption v2 (tracé réel)",
       "at": "2026-10-16T10:34:37+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-03T18:10:52.129Z"
     }
   ],
   "origine": "manuel"
