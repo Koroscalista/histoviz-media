@@ -1,20 +1,24 @@
 {
   "slug": "who-really-rules-the-champions-league",
   "notion_id": 303,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 5,
   "format": "filler",
   "type": "race",
   "media": {
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/who-really-rules-the-champions-league/who-really-rules-the-champions-league.mp4",
-    "duree_s": 49.0
+    "duree_s": 49
   },
   "caption": "🏆 Who really rules the Champions League, all-time titles — 1956 → 2026.\n\nReal Madrid win the first five European Cups, and nobody ever closes the gap. Dynasties come and go (Ajax and Bayern in the 70s, Liverpool, then Milan around 1990), but Real keep adding: three in a row from 2016 to 2018, 15 titles by 2026. Milan, second, sit on 7, not even half 👑 And PSG, first-time winners in 2025, retain the trophy in 2026.\n\n📊 Data: List of European Cup and UEFA Champions League finals, Wikipedia (CC BY-SA 4.0), after RSSSF and the UEFA Champions League Statistics Handbook. European Cup (1956–1992) and Champions League (since 1993) combined, each title counted in the year of the final.\n\n#championsleague #realmadrid #ucl #football #history #dataviz #soccer #europeancup",
   "post_at": "2026-12-06T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18080056724733483",
+    "permalink": "https://www.instagram.com/reel/DgnUXP_T5uU/",
+    "published_at": "2026-12-06T16:48:16.131Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-01T08:13:58+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-06T16:48:16.131Z"
     }
   ],
   "origine": "evergreen"
