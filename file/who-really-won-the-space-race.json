@@ -1,7 +1,7 @@
 {
   "slug": "who-really-won-the-space-race",
   "notion_id": 298,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 1,
   "format": "filler",
   "type": "race",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "17983875360159822",
+    "permalink": "https://www.instagram.com/reel/DgpzxDahZTP/",
+    "published_at": "2026-12-07T16:01:15.251Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-01T08:13:58+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-07T16:01:15.251Z"
     }
   ],
   "origine": "evergreen"
