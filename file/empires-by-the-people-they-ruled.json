@@ -12,7 +12,10 @@
   "caption": null,
   "post_at": null,
   "priorite": 0,
-  "bloque": null,
+  "bloque": {
+    "raison": "ingestion à faire — pas de série population-par-empire ; HYDE 3.3 par pays requis (input/datasets/hyde-pop.csv) ou feu vert d'Alexis sur le repli répartition uniforme",
+    "at": "2026-12-08T08:15:45+00:00"
+  },
   "abandonne": false,
   "publication": null,
   "historique": [

@@ -1,7 +1,7 @@
 {
   "slug": "a-world-awash-in-beer",
   "notion_id": 92,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 3,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/a-world-awash-in-beer/a-world-awash-in-beer.mp4",
     "duree_s": 43.4
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🍺 Who brews the most beer — 1961 → 2023.\n\nFor forty years the US sits on top, with Germany and Britain behind it. Then China, which brewed almost nothing in 1978, climbs with every year of reform and urbanisation, and overtakes America in 2002 🌏 By 2023 it brews 36.4 million tonnes, nearly double the US. Beer follows money and cities: Brazil and Mexico, now 3rd and 4th, tell a similar story.\n\n📊 Data: FAO, FAOSTAT (CC BY 4.0), production of malted-barley beer. USSR, Czechoslovakia and Belgium-Luxembourg appear as FAO reported them before their break-up.\n\n#beer #china #history #dataviz #data #brewing #economy #globalization",
+  "post_at": "2026-12-11T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-08T08:14:34+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-08T08:32:32+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-08T08:32:32+00:00"
     }
   ]
 }

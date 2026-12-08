@@ -1,7 +1,7 @@
 {
   "slug": "most-international-wins",
   "notion_id": 347,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 5,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/most-international-wins/most-international-wins.mp4",
     "duree_s": 75.0
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "⚽ Who has won the most international football matches — 1900 → 2025.\n\nEngland and Scotland played the first international back in 1872, and that head start keeps England on top for 90 years. Brazil only starts in 1914, but once it gets going it wins at a far higher rate 🇧🇷 and finally passes England in 1999. By 2025: Brazil 667 wins, England 623.\n\n📊 Data: martj42/international_results dataset by Mart Jürisoo (CC0). Men's full internationals; a win is decided on the final score including extra time, shoot-outs count as draws. Germany includes West Germany; East Germany is counted separately.\n\n#football #brazil #england #history #dataviz #soccer #worldcup #sports",
+  "post_at": "2026-12-13T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-08T08:17:28+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-08T08:32:32+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-08T08:32:32+00:00"
     }
   ]
 }
