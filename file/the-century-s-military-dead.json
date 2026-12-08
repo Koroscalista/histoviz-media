@@ -1,10 +1,10 @@
 {
   "slug": "the-century-s-military-dead",
   "notion_id": 64,
-  "statut": "idée",
+  "statut": "prêt",
   "pilier": 2,
-  "format": null,
-  "type": null,
+  "format": "filler",
+  "type": "race",
   "media": {
     "mp4_url": null,
     "duree_s": null
@@ -12,13 +12,20 @@
   "caption": null,
   "post_at": null,
   "priorite": 0,
-  "bloque": null,
+  "bloque": {
+    "raison": "à valider (sensible) — édito 08/12 : bilan de morts militaires (CoW inter-state) ; feu vert d'Alexis requis avant calendrier ; licence CoW usage commercial à vérifier",
+    "at": "2026-12-08T08:15:45+00:00"
+  },
   "abandonne": false,
   "publication": null,
   "historique": [
     {
       "statut": "idée",
       "at": "2026-11-17T08:12:27+00:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-08T08:15:45+00:00"
     }
   ]
 }
