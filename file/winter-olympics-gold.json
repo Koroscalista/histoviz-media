@@ -1,13 +1,13 @@
 {
   "slug": "winter-olympics-gold",
   "notion_id": 345,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 5,
   "format": "filler",
   "type": "race",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/winter-olympics-gold/winter-olympics-gold.mp4",
+    "duree_s": 71.366016
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-08T08:11:17+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-08T08:30:31+00:00"
     }
   ]
 }
