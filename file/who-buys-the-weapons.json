@@ -1,7 +1,7 @@
 {
   "slug": "who-buys-the-weapons",
   "notion_id": 346,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 2,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/who-buys-the-weapons/who-buys-the-weapons.mp4",
     "duree_s": 45.5
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🪖 Who buys the world's weapons — 1960 → 2025.\n\nThe top of this chart is a map of wars, fought or feared. Iran under the Shah in the mid-1970s, Libya and Iraq around the Iran–Iraq War, India and the Gulf states for decades. Then Ukraine: almost nothing in 2021, the world's biggest importer in 2023 and 2024, as arms poured in after Russia's invasion. Every bar is a delivery meant to be used.\n\n📊 Data: SIPRI Arms Transfers Database, via World Bank Open Data (CC BY 4.0). Values are SIPRI trend-indicator values (TIV), a measure of volume, not sale price; yearly figures swing with individual deliveries. Countries that no longer exist (USSR, East Germany…) are not in the series.\n\n#armstrade #ukraine #history #dataviz #weapons #geopolitics #sipri #war",
+  "post_at": "2026-12-14T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-08T08:27:55+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-08T08:32:32+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-08T08:32:32+00:00"
     }
   ]
 }
