@@ -1,13 +1,13 @@
 {
   "slug": "tour-de-france-wins-by-nation",
   "notion_id": 348,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 5,
   "format": "filler",
   "type": "race",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/tour-de-france-wins-by-nation/tour-de-france-wins-by-nation.mp4",
+    "duree_s": 73.8
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-08T08:39:46+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-08T08:46:30+00:00"
     }
   ]
 }

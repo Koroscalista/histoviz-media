@@ -1,13 +1,13 @@
 {
   "slug": "europe-political-regimes",
   "notion_id": 112,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 1,
   "format": "filler",
   "type": "territoire",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/europe-political-regimes/europe-political-regimes.mp4",
+    "duree_s": 75.0
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-08T08:39:46+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-08T08:43:54+00:00"
     }
   ]
 }
