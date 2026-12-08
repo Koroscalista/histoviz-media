@@ -1,13 +1,13 @@
 {
   "slug": "a-world-awash-in-beer",
   "notion_id": 92,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 3,
   "format": "filler",
   "type": "race",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/a-world-awash-in-beer/a-world-awash-in-beer.mp4",
+    "duree_s": 43.4
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-08T08:11:17+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-08T08:14:34+00:00"
     }
   ]
 }
