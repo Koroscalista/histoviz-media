@@ -1,20 +1,24 @@
 {
   "slug": "the-largest-empires-in-history",
   "notion_id": 54,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 1,
   "format": "filler",
   "type": "race",
   "media": {
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/the-largest-empires-in-history/the-largest-empires-in-history.mp4",
-    "duree_s": 75.0
+    "duree_s": 75
   },
   "caption": "🗺️ The largest empires in history, by land area — 600 BC → 1920.\n\nWatch the lead keep changing hands: Persia, Macedon, Rome, Han China, the Caliphates. Then the Mongols jump to 27.4 million km² in 1279 ⚔️ and that record stands for more than six centuries. An empire built on horseback could conquer faster than anyone could govern it: within a generation it had split into rival khanates. Only the British Empire ever went bigger, 29 million km² by 1920, and it did it with ships, stitching colonies together across oceans.\n\n📊 Data: Cliopatria, Seshat Global History Databank (Bennett et al., 2025, CC BY 4.0). Areas are estimates from scholarly border reconstructions, one version of history, not a survey. Composite empires count as a whole; multi-state groupings like the Warring States are left out.\n\n#empires #mongols #history #dataviz #maps #britishempire #ancienthistory #worldhistory",
   "post_at": "2026-12-09T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18395387527224321",
+    "permalink": "https://www.instagram.com/reel/Dgu9pkOzUbT/",
+    "published_at": "2026-12-09T16:03:55.617Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-08T08:32:32+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-09T16:03:55.617Z"
     }
   ]
 }
