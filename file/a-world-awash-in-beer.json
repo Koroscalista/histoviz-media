@@ -1,7 +1,7 @@
 {
   "slug": "a-world-awash-in-beer",
   "notion_id": 92,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 3,
   "format": "filler",
   "type": "race",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18120889904617350",
+    "permalink": "https://www.instagram.com/reel/Dg0IiyoRcdX/",
+    "published_at": "2026-12-11T16:15:22.012Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-08T08:32:32+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-11T16:15:22.012Z"
     }
   ]
 }
