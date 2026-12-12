@@ -1,20 +1,24 @@
 {
   "slug": "nations-drowning-in-debt",
   "notion_id": 88,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 4,
   "format": "filler",
   "type": "race",
   "media": {
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/nations-drowning-in-debt/nations-drowning-in-debt.mp4",
-    "duree_s": 75.0
+    "duree_s": 75
   },
   "caption": "💸 Nations drowning in debt, public debt as a share of GDP — 1900 → 2024.\n\nThe biggest spikes are wars. Britain reaches 270% of GDP in 1946 after paying for two world wars, yet today it is not even in the top ten. Peacetime brings different leaders: Nicaragua and Sudan in the debt crises of the 1980s and 90s, Greece after 2010, and Japan, which kept borrowing through the long slump after its 1990 bubble burst and now carries 237% 📉\n\n📊 Data: IMF Public Finances in Modern History Database (Mauro et al., 2015; Dec 2025 update), via the IMF DataMapper. Coverage grows over time, from 23 countries in 1900 to 151 since 2000: late entries are new data, not new debt.\n\n#debt #economy #history #dataviz #data #japan #uk #finance",
   "post_at": "2026-12-12T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "17996951175118678",
+    "permalink": "https://www.instagram.com/reel/Dg3AEFfhVQg/",
+    "published_at": "2026-12-12T18:59:02.002Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-08T08:32:32+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-12T18:59:02.002Z"
     }
   ]
 }
