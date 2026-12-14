@@ -1,7 +1,7 @@
 {
   "slug": "who-buys-the-weapons",
   "notion_id": 346,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 2,
   "format": "filler",
   "type": "race",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "17882736045567161",
+    "permalink": "https://www.instagram.com/reel/Dg72HB6vI4p/",
+    "published_at": "2026-12-14T16:08:04.245Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-08T08:32:32+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-14T16:08:04.245Z"
     }
   ]
 }
