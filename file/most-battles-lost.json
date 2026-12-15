@@ -1,7 +1,7 @@
 {
   "slug": "most-battles-lost",
   "notion_id": 350,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 2,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/most-battles-lost/most-battles-lost.mp4",
     "duree_s": 70.4
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "⚔️ Who has lost the most major battles? The top 10 each year — 1500 → 2003.\n\nFrance leads this ranking, and the battles-won one too 🇫🇷 Fighting more wars than anyone means losing more of them: 262 major victories, 225 defeats. Watch the Revolutionary and Napoleonic wars, when France takes 107 defeats in 24 years fighting the rest of Europe. The 20th century belongs to Germany, which climbs from 75 to 208 defeats in two world wars, 44 of them in 1944 alone.\n\n📊 Data: Historical Conflict Event Dataset (Miller & Bakar, 2022), based on Jaques' Dictionary of Battles and Sieges, Harvard Dataverse (CC0). Major battles = magnitude 3+ on the Lehmann-Zhukov scale, counted from antiquity; the chart shows the top 10 from 1500. A coalition defeat counts for every losing member, historical states are credited to today's country (Prussia → Germany, Ottoman Empire → Turkey), civil wars count for no one.\n\n#battles #france #history #dataviz #militaryhistory #war #napoleon #europe",
+  "post_at": "2026-12-22T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-15T08:30:08+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-15T08:40:03+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-15T08:40:03+00:00"
     }
   ],
   "origine": "evergreen"

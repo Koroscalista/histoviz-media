@@ -1,7 +1,7 @@
 {
   "slug": "south-america-political-regimes",
   "notion_id": 111,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 1,
   "format": "filler",
   "type": "territoire",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/south-america-political-regimes/south-america-political-regimes.mp4",
     "duree_s": 75.0
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🗳️ South America's political regimes, year by year — 1900 → 2025.\n\nIn 1900 not one of the twelve countries is a democracy; Uruguay becomes the first in 1923. Watch the map darken twice: in 1930, when the Depression brings down governments in Bolivia, Brazil and Peru, and again in the 1970s, when Cold War juntas take Chile, Uruguay and Argentina 🪖 Then the debt crisis of the 1980s discredits the generals, and by 1990 not a single closed autocracy is left. In 2025 eleven of the twelve are democracies; Venezuela, which slid back in 2002, is the exception.\n\n📊 Data: V-Dem (2026), Regimes of the World classification (Lührmann, Tannenberg & Lindberg), via Our World in Data (CC BY 4.0). An expert reconstruction, not a contemporaneous measurement; 6 country-years with no classification carry the previous year forward. Today's borders are used as a neutral canvas; French Guiana (France) is left uncoloured.\n🌍 Land: Natural Earth\n\n#southamerica #democracy #history #dataviz #maps #latinamerica #politics #coldwar",
+  "post_at": "2026-12-18T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-15T08:36:15+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-15T08:40:03+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-15T08:40:03+00:00"
     }
   ],
   "origine": "evergreen"
