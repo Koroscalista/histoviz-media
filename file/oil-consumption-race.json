@@ -1,13 +1,13 @@
 {
   "slug": "oil-consumption-race",
   "notion_id": 82,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 4,
   "format": "filler",
   "type": "race",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/oil-consumption-race/oil-consumption-race.mp4",
+    "duree_s": 31.2
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-15T08:24:32+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-15T08:31:24+00:00"
     }
   ],
   "origine": "evergreen"

@@ -1,13 +1,13 @@
 {
   "slug": "reseau-paris-metro",
   "notion_id": 142,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/reseau-paris-metro/reseau-paris-metro.mp4",
+    "duree_s": 74.4
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-15T08:24:32+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-15T08:33:40+00:00"
     }
   ],
   "origine": "evergreen"
