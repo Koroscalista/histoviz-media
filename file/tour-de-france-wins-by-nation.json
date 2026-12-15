@@ -1,7 +1,7 @@
 {
   "slug": "tour-de-france-wins-by-nation",
   "notion_id": 348,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 5,
   "format": "filler",
   "type": "race",
@@ -9,10 +9,13 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/tour-de-france-wins-by-nation/tour-de-france-wins-by-nation.mp4",
     "duree_s": 73.8
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🚴 Who has won the most Tours de France? Wins by nation — 1903 → 2026.\n\nFrance has 36 Tours, twice Belgium's 18, and still leads by a mile. But watch when the French bar stops moving: 1985, Bernard Hinault's win, the last French one 🇫🇷 The next year an American took it for the first time, and since then the yellow jersey has gone to Spain, Britain, Denmark and now Slovenia, five wins since Pogačar's first in 2020. The frozen stretch from 1999 to 2005 isn't a glitch: Lance Armstrong's titles were stripped and never reassigned.\n\n📊 Data: Wikipedia, List of Tour de France general classification winners (CC BY-SA 4.0), after the ASO historical guide. No race in 1915–1918 and 1940–1946; the 1999–2005 titles stripped from Armstrong are not reassigned.\n\n#tourdefrance #cycling #france #history #dataviz #sports #yellowjersey #racechart",
+  "post_at": "2026-12-15T17:00:00+01:00",
   "priorite": 0,
-  "bloque": null,
+  "bloque": {
+    "raison": "data incomplète — Runner A 15/12 : le data.json rendu compte 13 nations, il manque l'Australie (Evans 2011) et la Colombie (Bernal 2019). À corriger par l'édito (source tdf-winners) puis re-rendre avant de lever le hold. Caption déjà rédigée.",
+    "at": "2026-12-15T08:13:07+00:00"
+  },
   "abandonne": false,
   "publication": null,
   "historique": [
@@ -27,6 +30,15 @@
     {
       "statut": "produit",
       "at": "2026-12-08T08:46:30+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-15T08:12:17+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-15T08:12:17+00:00"
     }
-  ]
+  ],
+  "origine": "evergreen"
 }

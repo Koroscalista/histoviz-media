@@ -1,7 +1,7 @@
 {
   "slug": "europe-political-regimes",
   "notion_id": 112,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 1,
   "format": "filler",
   "type": "territoire",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/europe-political-regimes/europe-political-regimes.mp4",
     "duree_s": 75.0
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🗳️ Europe between democracy and dictatorship, country by country — 1900 → 2025.\n\nWatch the map breathe in two great waves 🌊 After 1918 the fallen empires turn into new republics, then one by one they slide back: by 1944 only four countries still count as democracies. The second wave starts in the west in 1945 and only reaches the east when the Wall falls in 1989–90. The ending is the quiet part: liberal democracies peaked at 25 in 2009 and are down to 17 in 2025.\n\n📊 Data: V-Dem (2026), Regimes of the World classification (Lührmann, Tannenberg & Lindberg), processed by Our World in Data (CC BY 4.0). An expert reconstruction, not a contemporaneous measurement: the further back, the more it is a scholarly estimate. Today's borders are a neutral canvas; grey means no state to classify (e.g. divided Germany 1945–1990).\n🌍 Land: Natural Earth\n\n#europe #democracy #history #dataviz #maps #politics #historymap #20thcentury",
+  "post_at": "2026-12-15T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-08T08:43:54+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-15T08:12:17+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-15T08:12:17+00:00"
     }
   ]
 }
