@@ -1,7 +1,7 @@
 {
   "slug": "f1-champions-by-nation",
   "notion_id": 349,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 5,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/f1-champions-by-nation/f1-champions-by-nation.mp4",
     "duree_s": 53.166667
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🏎️ Which country makes F1 world champions? The top 10 nations — 1950 → 2026.\n\nArgentina owns the early years on Fangio's five titles, until Britain takes the lead in 1968 and never lets go 🇬🇧 By 2026 it holds 21 drivers' titles, more than Germany (12) and Brazil (8) combined, a lead that mirrors where the sport itself grew up, around the British teams and circuits. Germany only arrives in 1994 with Schumacher's first title, and the last frame brings a comeback: Kimi Antonelli's 2026 crown is Italy's first since 1953 🇮🇹\n\n📊 Data: Wikipedia, List of Formula One World Drivers' Champions (CC BY-SA 4.0), after ChicaneF1 and StatsF1. 77 titles won by drivers of 15 nations; the chart shows only the top 10, so Spain and the United States (2 each), Canada (1997), New Zealand and South Africa (1 each) are left out of the final ranking. The 2026 title was clinched at the Mexico City Grand Prix, round 19 of 23.\n\n#formula1 #f1 #history #dataviz #motorsport #sports #worldchampion #racechart",
+  "post_at": "2026-12-20T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-15T08:13:58+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-15T08:26:08+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-15T08:26:08+00:00"
     }
   ],
   "origine": "evergreen"
