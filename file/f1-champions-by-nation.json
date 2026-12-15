@@ -12,10 +12,7 @@
   "caption": null,
   "post_at": null,
   "priorite": 0,
-  "bloque": {
-    "raison": "data incomplète — Runner A 15/12 : l'image 1997 ne bouge pas, il manque le Canada (Villeneuve 1997). MP4 hébergé rendu sur cette data fausse. À corriger par l'édito puis re-rendre (render-host workflow_dispatch slug) avant de lever le hold.",
-    "at": "2026-12-15T08:14:31+00:00"
-  },
+  "bloque": null,
   "abandonne": false,
   "publication": null,
   "historique": [
