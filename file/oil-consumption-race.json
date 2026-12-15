@@ -1,7 +1,7 @@
 {
   "slug": "oil-consumption-race",
   "notion_id": 82,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 4,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/oil-consumption-race/oil-consumption-race.mp4",
     "duree_s": 31.2
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🛢️ Who burns the most oil? The top 10 countries each year — 1985 → 2024.\n\nThe US never loses first place, but watch the gap close 📉 In 1985 America burned 8.5 times as much oil as China; in 2024, only 11% more. China's use grew almost ninefold as it became the world's factory, India's nearly sixfold, while Japan, Germany, France, Italy and Russia all burn less than they did in 1985. Oil didn't go away (world use is up 64%), it moved east.\n\n📊 Data: Energy Institute Statistical Review of World Energy, via Our World in Data (CC BY 4.0). Oil consumption in TWh of primary energy; the chart shows the top 10 each year. Starts in 1985, the first year Russia, Ukraine and the other Soviet republics are reported separately.\n\n#oil #china #usa #history #dataviz #energy #economy #barchartrace",
+  "post_at": "2026-12-17T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-15T08:31:24+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-15T08:40:03+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-15T08:40:03+00:00"
     }
   ],
   "origine": "evergreen"

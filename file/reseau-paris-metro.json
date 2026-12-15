@@ -1,7 +1,7 @@
 {
   "slug": "reseau-paris-metro",
   "notion_id": 142,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/reseau-paris-metro/reseau-paris-metro.mp4",
     "duree_s": 74.4
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🚇 The Paris Métro, every section built at its real date — 1900 → 2024.\n\nTwo-thirds of today's network was already running in 1945 🕰️ The City of Paris built its Métro fast and for itself: 13 km for the 1900 World's Fair, 88 km by 1914, 165 km by 1945, a dense mesh packed inside the city. Then it almost stops: barely 8 km in the next 25 years, as post-war France bet on the car and later on the RER for the suburbs. Growth only resumes with suburban extensions from the 1970s, line 14 in 1998 and the 2020s extensions, reaching 247.9 km of track.\n\n📊 Data: citylines.co (section opening and closure years, ODbL), cross-checked against Wikidata line opening dates (CC0). Includes the rival Nord-Sud company's lines, today's 12 and 13. The counter measures track length, not route length; 3 undated sections are left out.\n🌍 Map: Paris arrondissements, OpenStreetMap via click_that_hood (ODbL)\n\n#paris #metro #history #dataviz #maps #france #urbanism #transit",
+  "post_at": "2026-12-19T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-15T08:33:40+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-15T08:40:03+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-15T08:40:03+00:00"
     }
   ],
   "origine": "evergreen"
