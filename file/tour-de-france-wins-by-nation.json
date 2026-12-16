@@ -1,7 +1,7 @@
 {
   "slug": "tour-de-france-wins-by-nation",
   "notion_id": 348,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 5,
   "format": "filler",
   "type": "race",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18157903126513748",
+    "permalink": "https://www.instagram.com/reel/DhA_nzHTdhc/",
+    "published_at": "2026-12-16T16:07:30.027Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-15T08:12:17+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-16T16:07:30.027Z"
     }
   ],
   "origine": "evergreen"
