@@ -1,7 +1,7 @@
 {
   "slug": "reseau-paris-metro",
   "notion_id": 142,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18131870915304678",
+    "permalink": "https://www.instagram.com/reel/DhItm_4hPDj/",
+    "published_at": "2026-12-19T16:04:07.457Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-15T08:40:03+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-19T16:04:07.457Z"
     }
   ],
   "origine": "evergreen"
