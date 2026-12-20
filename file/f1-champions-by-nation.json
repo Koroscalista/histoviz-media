@@ -1,7 +1,7 @@
 {
   "slug": "f1-champions-by-nation",
   "notion_id": 349,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 5,
   "format": "filler",
   "type": "race",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18069973799795644",
+    "permalink": "https://www.instagram.com/reel/DhLSU_witKU/",
+    "published_at": "2026-12-20T16:03:21.573Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-15T08:26:08+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-20T16:03:21.573Z"
     }
   ],
   "origine": "evergreen"
