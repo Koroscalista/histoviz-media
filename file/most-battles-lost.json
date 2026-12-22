@@ -1,7 +1,7 @@
 {
   "slug": "most-battles-lost",
   "notion_id": 350,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 2,
   "format": "filler",
   "type": "race",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18123872264060024",
+    "permalink": "https://www.instagram.com/reel/DhQl69cAuji/",
+    "published_at": "2026-12-22T17:30:41.530Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-15T08:40:03+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-22T17:30:41.530Z"
     }
   ],
   "origine": "evergreen"
