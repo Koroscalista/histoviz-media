@@ -1,7 +1,7 @@
 {
   "slug": "the-atoms-power",
   "notion_id": 84,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 4,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/the-atoms-power/the-atoms-power.mp4",
     "duree_s": 45.0
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "⚛️ Who makes the most nuclear power? — 1965 → 2025.\n\nIn 1965 Britain generates more nuclear electricity than the rest of the world combined. The USA passes it in 1971 and never gives the lead back. France is the one to follow: short of oil and gas of its own, it bets on reactors after the 1973 oil shock and goes from 15 TWh that year to 450 in 2006 🇫🇷 Then politics and accidents redraw the ranking. After Fukushima, Japan shuts its reactors down and drops from 292 TWh in 2010 to 18 in 2012. Germany closes its last plants in 2023. China goes the other way, passing France in 2020 and reaching 488 TWh in 2025.\n\n📊 Data: Energy Institute Statistical Review of World Energy and Ember, via Our World in Data (CC BY 4.0). The USSR is one country until 1984; from 1985 Russia, Ukraine and the other republics are reported separately. No figure for Ukraine after 2022.\n\n#nuclear #energy #history #dataviz #electricity #france #china #fukushima",
+  "post_at": "2026-12-30T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-22T08:41:22+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-22T08:45:13+00:00"
     }
   ],
   "origine": "evergreen"
