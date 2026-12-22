@@ -1,7 +1,7 @@
 {
   "slug": "reseau-london-tube",
   "notion_id": 143,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/reseau-london-tube/reseau-london-tube.mp4",
     "duree_s": 74.7
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🚇 The London Underground, drawn as the Tube reached each stretch — 1863 → 2021.\n\nIt starts with 5.8 km between Paddington and Farringdon, the world's first underground railway. Then look at the river: the north fills up, the south stays almost empty 🗺️ South London already had a dense web of suburban railways, which left the Tube far less room to grow. Much of the outer network wasn't built for the Tube either, it was taken over from older railways: part of the Bakerloo's route towards Harrow was laid in 1837 and only joined in 1917. The last big wave comes in 1946–1949, when the Central line pushes out into the suburbs. Since then the map has mostly been trimmed and patched, ending at 394 km.\n\n📊 Data: citylines.co (ODbL), checked against Wikidata (CC0). Sections appear when the Tube began serving them, not when the track was laid. We made three corrections: Battersea dated 2021, the never-built Watford extension removed, Watford Junction closed in 1982. The East London Line leaves in 2007 to become Overground.\n🌍 Land: borough outlines from OpenStreetMap via click_that_hood (ODbL)\n\n#london #londonunderground #thetube #history #dataviz #maps #trains #metro",
+  "post_at": "2026-12-23T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-22T08:38:13+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-22T08:45:13+00:00"
     }
   ],
   "origine": "evergreen"

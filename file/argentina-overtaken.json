@@ -1,7 +1,7 @@
 {
   "slug": "argentina-overtaken",
   "notion_id": 353,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 4,
   "format": "filler",
   "type": "trajectoires",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/argentina-overtaken/argentina-overtaken.mp4",
     "duree_s": 46.8
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🇦🇷 When Argentina was almost as rich as France — 1950 → 2022.\n\nIn 1950 the two are neck and neck: $7,949 per person in Argentina, $8,266 in France. South Korea stands at $998. Argentina never collapses to poverty, it stalls while the others run 📉 Western Europe rides its postwar boom, and Italy passes in 1959, Spain in 1976. South Korea industrialises through exports and goes by in 1988, in the middle of Argentina's debt-ridden 1980s. After the 2001–2002 crisis, Argentines are poorer than they were in 1974. Over the whole period their GDP per person grows 2.3 times. South Korea's grows 41 times, and ends above France's.\n\n📊 Data: Maddison Project Database 2023, Bolt & van Zanden (CC BY 4.0). GDP per person in constant 2011 international dollars, adjusted for price differences between countries. These are historical estimates, and an average says nothing about how income is shared.\n\n#argentina #economy #history #dataviz #southkorea #gdp #economichistory #france",
+  "post_at": "2026-12-28T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-22T08:29:11+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-22T08:45:13+00:00"
     }
   ],
   "origine": "evergreen"

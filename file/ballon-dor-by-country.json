@@ -1,7 +1,7 @@
 {
   "slug": "ballon-dor-by-country",
   "notion_id": 351,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 5,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/ballon-dor-by-country/ballon-dor-by-country.mp4",
     "duree_s": 45.5
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "⚽ Which country wins the Ballon d'Or? — 1956 → 2026.\n\nFrance and Argentina are tied on eight. France needed six players, Argentina needed one: Lionel Messi 🇦🇷 Argentina's late start isn't about talent, it's about the rules. Until 1995 only European players were eligible, so decades of South American greats never had a chance. The first year it opened, Liberia won. Brazil then collected five by 2007, and Messi began his run in 2009. The irony: two Argentine-born players had won long before him, but Di Stéfano counts for Spain and Sívori for Italy.\n\n📊 Data: Ballon d'Or, Wikipedia (CC BY-SA 4.0), after France Football. Men's award, cumulative wins by nationality as listed at the time. West Germany is counted with Germany; the USSR and Czechoslovakia stay separate. Includes the 2010–2015 FIFA Ballon d'Or; no award in 2020.\n\n#ballondor #football #messi #history #dataviz #soccer #argentina #france",
+  "post_at": "2026-12-25T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-22T08:33:35+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-22T08:45:13+00:00"
     }
   ],
   "origine": "evergreen"

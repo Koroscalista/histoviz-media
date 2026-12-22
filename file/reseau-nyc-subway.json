@@ -1,7 +1,7 @@
 {
   "slug": "reseau-nyc-subway",
   "notion_id": 144,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/reseau-nyc-subway/reseau-nyc-subway.mp4",
     "duree_s": 45.9
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🚇 New York's subway, track by track — 1865 → 2017.\n\nMost of what New Yorkers ride today was built in one lifetime: 79% of the track mapped here opened between 1904 and 1940, and only 7% after. Look for two bursts 🏗️ From 1915 to 1920, the city and two private companies push lines deep into Brooklyn, Queens and the Bronx, adding almost 450 km of track in six years. In the 1930s the city builds a system of its own, the Independent. Then the bars at the bottom nearly vanish. The oldest lines on the map aren't subways at all, but steam and elevated railroads later absorbed or demolished.\n\n📊 Data: OpenHistoricalMap contributors (ODbL). The counter shows km of track, not route length: a four-track line counts four times. Coverage of demolished lines is incomplete, and Manhattan's old elevated railways are largely missing. Yards, PATH and the JFK AirTrain are left out.\n🌍 Land: boroughs and shoreline from OpenStreetMap via click_that_hood\n\n#nyc #subway #newyork #history #dataviz #maps #trains #brooklyn",
+  "post_at": "2026-12-27T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-22T08:39:42+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-22T08:45:13+00:00"
     }
   ],
   "origine": "evergreen"

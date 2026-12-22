@@ -1,7 +1,7 @@
 {
   "slug": "davis-cup-titles",
   "notion_id": 352,
-  "statut": "produit",
+  "statut": "programmé",
   "pilier": 5,
   "format": "filler",
   "type": "race",
@@ -9,8 +9,8 @@
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/davis-cup-titles/davis-cup-titles.mp4",
     "duree_s": 63.0
   },
-  "caption": null,
-  "post_at": null,
+  "caption": "🎾 Who has won the most Davis Cups? — 1900 → 2026.\n\nFor more than seventy years, only four nations ever lift it: the USA, Britain, Australia and France. The format helped. Until the early 1970s the defending champion went straight to the final, while everyone else had to fight through the draw 🏆 Australia uses it best, going from 7 titles to 22 between 1950 and 1967. By 1977 it is level with the USA at 24 each, then the Americans pull away. But the club has opened up: ten more nations have won since 1974, the USA has been stuck on 32 since 2007, and Italy has just taken four in a row.\n\n📊 Data: List of Davis Cup champions, Wikipedia (CC BY-SA 4.0), after daviscup.com. As in the official all-time table, Australasia counts with Australia, the British Isles with the UK, Czechoslovakia with Czechia, West Germany with Germany, and the Russian Tennis Federation (2021) with Russia.\n\n#daviscup #tennis #history #dataviz #australia #usa #italy #sports",
+  "post_at": "2026-12-29T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
@@ -27,6 +27,14 @@
     {
       "statut": "produit",
       "at": "2026-12-22T08:35:51+00:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-22T08:45:13+00:00"
     }
   ],
   "origine": "evergreen"
