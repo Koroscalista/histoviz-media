@@ -1,13 +1,13 @@
 {
   "slug": "reseau-nyc-subway",
   "notion_id": 144,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/reseau-nyc-subway/reseau-nyc-subway.mp4",
+    "duree_s": 45.9
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-22T08:25:59+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-22T08:39:42+00:00"
     }
   ],
   "origine": "evergreen"

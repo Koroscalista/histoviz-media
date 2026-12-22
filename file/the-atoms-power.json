@@ -1,13 +1,13 @@
 {
   "slug": "the-atoms-power",
   "notion_id": 84,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 4,
   "format": "filler",
   "type": "race",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/the-atoms-power/the-atoms-power.mp4",
+    "duree_s": 45.0
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-22T08:25:59+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-22T08:41:22+00:00"
     }
   ],
   "origine": "evergreen"

@@ -1,13 +1,13 @@
 {
   "slug": "ballon-dor-by-country",
   "notion_id": 351,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 5,
   "format": "filler",
   "type": "race",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/ballon-dor-by-country/ballon-dor-by-country.mp4",
+    "duree_s": 45.5
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-22T08:25:59+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-22T08:33:35+00:00"
     }
   ],
   "origine": "evergreen"

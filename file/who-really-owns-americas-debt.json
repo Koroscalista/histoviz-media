@@ -1,13 +1,13 @@
 {
   "slug": "who-really-owns-americas-debt",
   "notion_id": 300,
-  "statut": "prêt",
+  "statut": "produit",
   "pilier": 4,
   "format": "filler",
   "type": "race",
   "media": {
-    "mp4_url": null,
-    "duree_s": null
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/who-really-owns-americas-debt/who-really-owns-americas-debt.mp4",
+    "duree_s": 40.0
   },
   "caption": null,
   "post_at": null,
@@ -23,6 +23,10 @@
     {
       "statut": "prêt",
       "at": "2026-12-22T08:25:59+00:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-22T08:43:03+00:00"
     }
   ],
   "origine": "evergreen"
