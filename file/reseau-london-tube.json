@@ -1,7 +1,7 @@
 {
   "slug": "reseau-london-tube",
   "notion_id": 143,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "17985004701161743",
+    "permalink": "https://www.instagram.com/reel/DhTGKcIvso3/",
+    "published_at": "2026-12-23T16:51:01.076Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-23T16:51:01.076Z"
     }
   ],
   "origine": "evergreen"
