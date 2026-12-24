@@ -1,20 +1,24 @@
 {
   "slug": "who-really-owns-americas-debt",
   "notion_id": 300,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 4,
   "format": "filler",
   "type": "race",
   "media": {
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/who-really-owns-americas-debt/who-really-owns-americas-debt.mp4",
-    "duree_s": 40.0
+    "duree_s": 40
   },
   "caption": "💵 Who holds America's debt abroad? — 2000 → 2025.\n\nNot mainly China, not anymore. In the 2000s China turned its export earnings into dollar reserves, overtook Japan in 2008 and peaked at $1,270 billion in 2013. It has since fallen to $684 billion, and Japan is back on top with $1,186 billion 🇯🇵 The surprise is second place: the United Kingdom, at $863 billion. That doesn't mean the British are buying it all. London is a global financial centre, and bonds kept there for investors from elsewhere count as British. The same effect lifts Belgium, Luxembourg, Ireland and the Cayman Islands.\n\n📊 Data: US Treasury and Federal Reserve, Treasury International Capital system (public domain). End-of-December holdings, current dollars. Foreign holders only: most US federal debt is held inside the United States. Securities are attributed to where they are kept, not to their final owner. Collection methods changed several times before 2012.\n\n#usdebt #economy #history #dataviz #finance #china #japan #treasury",
   "post_at": "2026-12-24T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18107021099377387",
+    "permalink": "https://www.instagram.com/reel/DhVlce6SVFk/",
+    "published_at": "2026-12-24T16:02:49.248Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-24T16:02:49.248Z"
     }
   ],
   "origine": "evergreen"
