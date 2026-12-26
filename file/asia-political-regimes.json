@@ -1,20 +1,24 @@
 {
   "slug": "asia-political-regimes",
   "notion_id": 113,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 1,
   "format": "filler",
   "type": "territoire",
   "media": {
     "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/asia-political-regimes/asia-political-regimes.mp4",
-    "duree_s": 75.0
+    "duree_s": 75
   },
   "caption": "🌏 Asia's political regimes, year by year — 1900 → 2025.\n\nIn 1900 the map has no democracy at all: thirty-eight closed autocracies, in a continent of monarchies and colonial empires. Independence and the postwar settlement bring the first real shift, and in 1952 India is classed as an electoral democracy and Japan as a liberal one 🗳️ The next wave comes late in the century, with South Korea and the Philippines in the 1980s, Mongolia as the Soviet bloc collapses, and Taiwan's first direct presidential election in 1996. But it was never one-way: closed autocracies rise from nine in 2012 to fifteen in 2025, with Myanmar and Afghanistan among them since 2021. Four liberal democracies remain: Japan, South Korea, Taiwan and Cyprus.\n\n📊 Data: V-Dem (2026), Regimes of the World classification (Lührmann, Tannenberg & Lindberg), via Our World in Data (CC BY 4.0). An expert assessment, not a contemporaneous measurement. 46 countries and territories, Russia included; Bahrain, Hong Kong and Singapore are too small to draw. Grey = no data.\n🗺️ Land: Natural Earth. Today's borders, used as a neutral canvas: no position on any territorial claim.\n\n#asia #democracy #history #dataviz #maps #politics #geopolitics #historymap",
   "post_at": "2026-12-26T17:00:00+01:00",
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "17955912471054475",
+    "permalink": "https://www.instagram.com/reel/Dhau_dzBUZz/",
+    "published_at": "2026-12-26T16:02:29.983Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-26T16:02:29.983Z"
     }
   ],
   "origine": "evergreen"
