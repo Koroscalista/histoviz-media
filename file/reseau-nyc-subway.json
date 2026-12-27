@@ -1,7 +1,7 @@
 {
   "slug": "reseau-nyc-subway",
   "notion_id": 144,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 3,
   "format": "filler",
   "type": "reseau",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "18114419912529641",
+    "permalink": "https://www.instagram.com/reel/DhdUJEVu1rJ/",
+    "published_at": "2026-12-27T16:05:28.311Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-27T16:05:28.311Z"
     }
   ],
   "origine": "evergreen"
