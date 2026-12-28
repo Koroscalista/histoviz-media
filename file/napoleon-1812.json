@@ -1,0 +1,41 @@
+{
+  "slug": "napoleon-1812",
+  "notion_id": 358,
+  "statut": "programmé",
+  "pilier": 2,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/napoleon-1812/napoleon-1812.mp4",
+    "duree_s": 13.0
+  },
+  "caption": "❄️ Napoleon in Russia, June → December 1812\n\nThe retreat from Moscow and the Russian winter get the blame, but the army had already melted before the first snow. Hunger, typhus, heat, desertion, garrisons and Borodino took more than 300,000 men on the way in. About 100,000 entered Moscow. About 10,000 crossed back.\n\n📊 Data: Charles-Joseph Minard's 1869 map, digitised in HistData. His figures are rounded; men left on the flanks who rejoined during the retreat are counted in the return. Historians still debate the totals.\n\n#napoleon #history #russia #1812 #militaryhistory #minard #dataviz #war",
+  "post_at": "2027-01-04T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

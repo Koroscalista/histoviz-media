@@ -1,0 +1,41 @@
+{
+  "slug": "armies-1900-2022",
+  "notion_id": 383,
+  "statut": "programmé",
+  "pilier": 2,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/armies-1900-2022/armies-1900-2022.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "🪖 The world's biggest armies, 1900 → 2022\n\nIn 1900 the great armies were European: Russia, Germany, France, Britain, plus imperial China. The USA had 126,000 soldiers. Today France and Germany are far down the list, and North Korea, a country of 26 million people, has more personnel than Russia had in 2022.\n\n📊 Data: Correlates of War, National Material Capabilities v7. Active military personnel, estimates for several countries. India in 1900 was under British rule.\n\n#military #army #history #ww1 #northkorea #geopolitics #dataviz #empire",
+  "post_at": "2027-01-29T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

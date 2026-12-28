@@ -1,0 +1,41 @@
+{
+  "slug": "us-immigrants-1910-2025",
+  "notion_id": 367,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/us-immigrants-1910-2025/us-immigrants-1910-2025.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "🗽 Where America's immigrants were born, 1910 → 2025\n\nIn 1910 the largest groups were German, Irish, Italian, British, Canadian and Russian. Only 4,664 people in the country had been born in India. Laws passed in the 1920s cut European immigration, and the 1965 reform ended the quotas that favoured Europeans. Most immigrants now come from Latin America and Asia. India now stands at 3.4 million.\n\n📊 Data: US Census Bureau, 1910 census and American Community Survey 2025. People born abroad and living in the USA, not arrivals that year. Ireland in 1910 is the whole island; Russia is the Russian Empire without Poland; China excludes Hong Kong and Taiwan.\n\n#immigration #usa #ellisisland #history #dataviz #census #population #newyork",
+  "post_at": "2027-01-13T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

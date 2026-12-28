@@ -1,0 +1,41 @@
+{
+  "slug": "fr-jobs-1806-2025",
+  "notion_id": 357,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/fr-jobs-1806-2025/fr-jobs-1806-2025.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "🌾 What the French do for a living, 1806 → 2025\n\nUnder Napoleon, 65% of French workers farmed the land. Today it is 2%. Industry and building are back to about one job in five, but only after rising to nearly 40% in the 1970s and falling again.\n\n📊 Data: Marchand and Thélot (Insee, 1991) for 1806, a reconstruction of the working population; ILO modelled estimates via the World Bank for 2025.\n\n#france #history #work #jobs #farming #napoleon #dataviz #economics",
+  "post_at": "2027-01-03T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

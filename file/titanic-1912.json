@@ -1,0 +1,41 @@
+{
+  "slug": "titanic-1912",
+  "notion_id": 364,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/titanic-1912/titanic-1912.mp4",
+    "duree_s": 13.0
+  },
+  "caption": "🚢 Who survived the Titanic? 15 April 1912\n\nFirst class made up 15% of the people on board and 29% of the survivors. Its cabins were closest to the boat deck, and many third-class passengers reached it after most boats had left. The crew lost the most people: 673.\n\n📊 Data: British Board of Trade inquiry (1912), in the version published by Dawson (1995). Counts vary slightly between sources.\n\n#titanic #history #1912 #ship #ocean #dataviz #disaster #whitestarline",
+  "post_at": "2027-01-10T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

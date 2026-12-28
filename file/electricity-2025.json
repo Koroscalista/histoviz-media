@@ -1,0 +1,41 @@
+{
+  "slug": "electricity-2025",
+  "notion_id": 386,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/electricity-2025/electricity-2025.mp4",
+    "duree_s": 10.0
+  },
+  "caption": "⚡ How each country makes its electricity, 2025\n\nA power grid is a country's history: Norway dammed its fjords, France went nuclear after the 1973 oil shock, South Africa and India sit on coal. Britain, which opened the first public coal power station in 1882, closed its last coal power station in 2024.\n\n📊 Data: Ember and Energy Institute, via Our World in Data. Share of electricity generated in each country, not consumed.\n\n#electricity #energy #nuclear #coal #france #norway #dataviz #climate",
+  "post_at": "2027-02-01T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

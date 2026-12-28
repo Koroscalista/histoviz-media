@@ -1,0 +1,41 @@
+{
+  "slug": "us-stocks-2026",
+  "notion_id": 380,
+  "statut": "programmé",
+  "pilier": 4,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/us-stocks-2026/us-stocks-2026.mp4",
+    "duree_s": 13.0
+  },
+  "caption": "📈 Who owns America's stocks? 2026\n\nThe news reports the stock market as if it were everyone's. The richest 10% of US households own 88% of all shares and mutual funds, and half of that sits with the top 1%. The bottom half owns 0.4%. Groups are ranked by net worth.\n\n📊 Data: Federal Reserve, Distributional Financial Accounts, Q3 2026. Directly held shares and mutual funds; pension plans are counted separately.\n\n#stocks #wallstreet #wealth #inequality #usa #economics #dataviz #investing",
+  "post_at": "2027-01-26T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

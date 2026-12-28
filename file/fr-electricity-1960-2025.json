@@ -1,0 +1,41 @@
+{
+  "slug": "fr-electricity-1960-2025",
+  "notion_id": 381,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/fr-electricity-1960-2025/fr-electricity-1960-2025.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "⚡ How France went nuclear, 1960 → 2025\n\nIn 1960 French electricity came from dams and coal. After the 1973 oil shock the government bet everything on nuclear and built most of its reactors in about 15 years. Today they make 69% of the country's power, and coal has almost disappeared.\n\n📊 Data: International Energy Agency for 1960; Ember and Energy Institute via Our World in Data for 2025. Shares of production: total output grew enormously, so a smaller share for dams does not mean less hydro power.\n\n#france #nuclear #energy #electricity #history #dataviz #climate #edf",
+  "post_at": "2027-01-27T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

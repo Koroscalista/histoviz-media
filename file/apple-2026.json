@@ -1,0 +1,41 @@
+{
+  "slug": "apple-2026",
+  "notion_id": 392,
+  "statut": "programmé",
+  "pilier": 4,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/apple-2026/apple-2026.mp4",
+    "duree_s": 14.0
+  },
+  "caption": "🍎 Where does Apple's money go? Fiscal 2026\n\nOf every dollar Apple took in, 51¢ went on its products and services, 10¢ on research and 6¢ on stores, staff and advertising. It kept 28¢. For a company that mostly sells hardware, that is an extraordinary margin.\n\n📊 Data: Apple Form 10-K for the year to 26 September 2026, filed with the SEC (GAAP).\n\n#apple #business #profit #economics #iphone #dataviz #money #earnings",
+  "post_at": "2027-02-07T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

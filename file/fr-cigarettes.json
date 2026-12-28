@@ -1,0 +1,41 @@
+{
+  "slug": "fr-cigarettes",
+  "notion_id": 354,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/fr-cigarettes/fr-cigarettes.mp4",
+    "duree_s": 14.0
+  },
+  "caption": "🚬 Who earns what on a French pack of cigarettes? January 2026\n\nOut of €13.50, the state takes €11.14 in duty and VAT. The tobacconist keeps €1.39. The company that makes the cigarettes gets €0.97. In 1674 Louis XIV made the sale of tobacco a royal monopoly.\n\n📊 Data: French Customs, price breakdown of a typical premium pack in mainland France.\n\n#france #cigarettes #tax #tobacco #economics #dataviz #history #paris",
+  "post_at": "2026-12-31T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

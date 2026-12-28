@@ -1,0 +1,41 @@
+{
+  "slug": "us-budget-1943",
+  "notion_id": 390,
+  "statut": "programmé",
+  "pilier": 2,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/us-budget-1943/us-budget-1943.mp4",
+    "duree_s": 8.0
+  },
+  "caption": "🎖️ What a US tax dollar paid for in 1943\n\nAt the height of the war effort Washington spent $3.27 for every $1 it collected, and 85% of the budget went to the war. The gap was filled by borrowing, part of it from ordinary Americans buying war bonds.\n\n📊 Data: White House Office of Management and Budget, Historical Tables 1.1 and 3.1, fiscal year 1943 (July 1942 to June 1943).\n\n#ww2 #1943 #history #usa #warbonds #budget #economics #dataviz",
+  "post_at": "2027-02-05T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

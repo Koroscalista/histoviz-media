@@ -1,0 +1,41 @@
+{
+  "slug": "fr-wealth-1910",
+  "notion_id": 368,
+  "statut": "programmé",
+  "pilier": 4,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/fr-wealth-1910/fr-wealth-1910.mp4",
+    "duree_s": 13.0
+  },
+  "caption": "🎩 Who owned France in 1910?\n\nThe Belle Époque was beautiful for a few. The richest 1% owned 54% of the country's personal wealth: land, buildings, factories, Russian bonds. The poorer half of adults shared 1.6%. Two world wars, inflation and progressive taxes then broke up most of these fortunes.\n\n📊 Data: World Inequality Database. Net wealth of adults, split equally within couples; estimates built mostly from inheritance records.\n\n#france #belleepoque #wealth #history #inequality #paris #dataviz #1910",
+  "post_at": "2027-01-14T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

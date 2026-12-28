@@ -1,0 +1,41 @@
+{
+  "slug": "biggest-cities-1900-2025",
+  "notion_id": 369,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/biggest-cities-1900-2025/biggest-cities-1900-2025.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "🏙️ The world's biggest cities, 1900 → 2025\n\nIn 1900 the giants were London, New York, Paris, Berlin and Chicago. Jakarta had 115,000 people. It now has 42 million, more than any other city, according to the UN's new way of counting dense urban areas.\n\n📊 Data: Chandler (1987), digitised by Reba et al., for 1900; United Nations, World Urbanization Prospects 2025. The two sources do not draw city limits the same way, so compare ranks rather than exact figures.\n\n#cities #london #jakarta #tokyo #paris #history #dataviz #population",
+  "post_at": "2027-01-15T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

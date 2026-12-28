@@ -1,0 +1,41 @@
+{
+  "slug": "patents-1900-2025",
+  "notion_id": 363,
+  "statut": "programmé",
+  "pilier": 4,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/patents-1900-2025/patents-1900-2025.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "💡 Where are the world's patents filed? 1900 → 2025\n\nIn 1900 inventors went to Washington, London and Berlin. In 2025 China's patent office received 1.9 million applications, 49% of the world total and 3 times as many as the USA.\n\n📊 Data: WIPO. Applications received by each patent office, not the inventor's nationality, and an application is not a granted patent. The European Patent Office has taken many filings that once went to Paris, London or Berlin.\n\n#patents #inventions #innovation #china #history #technology #dataviz #economics",
+  "post_at": "2027-01-09T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

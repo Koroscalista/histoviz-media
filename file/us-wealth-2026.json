@@ -1,0 +1,41 @@
+{
+  "slug": "us-wealth-2026",
+  "notion_id": 384,
+  "statut": "programmé",
+  "pilier": 4,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/us-wealth-2026/us-wealth-2026.mp4",
+    "duree_s": 13.0
+  },
+  "caption": "💵 Who owns America's wealth? 2026\n\nThe richest 1% of US households hold 29% of the country's net worth. The entire bottom half holds 2.5%. When the Federal Reserve series begins in 1989, the top 1% held 23%.\n\n📊 Data: Federal Reserve, Distributional Financial Accounts, Q3 2026. Net worth is assets minus debts; it does not include Social Security.\n\n#wealth #inequality #usa #economics #money #history #dataviz #finance",
+  "post_at": "2027-01-30T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

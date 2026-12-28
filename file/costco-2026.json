@@ -1,0 +1,41 @@
+{
+  "slug": "costco-2026",
+  "notion_id": 394,
+  "statut": "programmé",
+  "pilier": 4,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/costco-2026/costco-2026.mp4",
+    "duree_s": 14.0
+  },
+  "caption": "🛒 Where does Costco's money go? Fiscal 2026\n\nCostco took in $303.2B and kept $9.2B. 87¢ of every dollar went on the goods themselves and 9¢ on staff and warehouses. The business works on tiny margins and enormous volume, helped by membership fees.\n\n📊 Data: Costco Form 10-K for the year to 30 August 2026, filed with the SEC (GAAP). Revenue includes membership fees.\n\n#costco #business #retail #profit #economics #dataviz #money #earnings",
+  "post_at": "2027-02-09T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "coffee-1961-2024",
+  "notion_id": 379,
+  "statut": "programmé",
+  "pilier": 3,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/coffee-1961-2024/coffee-1961-2024.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "☕ Who grows the world's coffee? 1961 → 2024\n\nIn 1961 Vietnam grew almost no coffee and Angola was the 4th largest producer on Earth. Then Angola's independence and civil war emptied its plantations, while Vietnam planted the Central Highlands after the reforms of 1986. It is now second only to Brazil.\n\n📊 Data: FAO, via Our World in Data. Green coffee beans. The source has no separate 1961 figure for Ethiopia.\n\n#coffee #vietnam #brazil #angola #history #dataviz #trade #food",
+  "post_at": "2027-01-25T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

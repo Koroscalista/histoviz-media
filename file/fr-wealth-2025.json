@@ -1,0 +1,41 @@
+{
+  "slug": "fr-wealth-2025",
+  "notion_id": 378,
+  "statut": "programmé",
+  "pilier": 4,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/fr-wealth-2025/fr-wealth-2025.mp4",
+    "duree_s": 13.0
+  },
+  "caption": "🏠 Who owns France today? 2025\n\nThe richest 1% own 27% of personal wealth, the poorest half 5%. The big change of the 20th century sits in between: a middle class that owns its home. The middle 40% now hold 36%.\n\n📊 Data: World Inequality Database. Net wealth of adults, split equally within couples. Recent years are estimates, and household surveys, which miss part of the largest fortunes, give the top 1% a smaller share.\n\n#france #wealth #inequality #money #realestate #economics #dataviz #paris",
+  "post_at": "2027-01-24T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

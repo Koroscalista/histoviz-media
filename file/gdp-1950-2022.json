@@ -1,0 +1,41 @@
+{
+  "slug": "gdp-1950-2022",
+  "notion_id": 385,
+  "statut": "programmé",
+  "pilier": 1,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/gdp-1950-2022/gdp-1950-2022.mp4",
+    "duree_s": 9.0
+  },
+  "caption": "💰 The world's biggest economies, 1950 → 2022\n\nIn 1950 Britain's economy was still larger than China's. On purchasing power, which counts what money actually buys at home, China passed the USA in the 2010s and India is now third. At market exchange rates the USA is still first: the two measures answer different questions.\n\n📊 Data: Maddison Project Database 2023, in 2011 international dollars (PPP). The 1950 Soviet figure covers the whole USSR; 2022 is Russia alone.\n\n#gdp #economy #china #usa #india #history #dataviz #economics",
+  "post_at": "2027-01-31T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}

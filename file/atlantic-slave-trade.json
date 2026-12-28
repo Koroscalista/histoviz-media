@@ -1,0 +1,41 @@
+{
+  "slug": "atlantic-slave-trade",
+  "notion_id": 374,
+  "statut": "programmé",
+  "pilier": 2,
+  "format": "filler",
+  "type": "rubans",
+  "media": {
+    "mp4_url": "https://github.com/Koroscalista/histoviz-media/releases/download/atlantic-slave-trade/atlantic-slave-trade.mp4",
+    "duree_s": 12.0
+  },
+  "caption": "The transatlantic slave trade, 1501 → 1866\n\nOver three and a half centuries, about 12.5 million African men, women and children were forced onto ships. About 10.7 million were alive when they landed, most of them in Brazil and the Caribbean. The others died of disease, thirst and violence during the crossing. Those who died in Africa before boarding are not counted here.\n\n📊 Data: SlaveVoyages, estimates built from the records of more than 36,000 voyages. Deaths are the difference between people embarked and landed.\n\n#history #slavetrade #africa #atlantic #blackhistory #memory #dataviz #slavevoyages",
+  "post_at": "2027-01-20T17:00:00+01:00",
+  "priorite": 0,
+  "bloque": null,
+  "abandonne": false,
+  "publication": null,
+  "historique": [
+    {
+      "statut": "idée",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "produit",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "prêt à publier",
+      "at": "2026-12-28T21:25:36+01:00"
+    },
+    {
+      "statut": "programmé",
+      "at": "2026-12-28T21:25:36+01:00"
+    }
+  ],
+  "origine": "evergreen"
+}
