@@ -59,6 +59,10 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: python3 tools/perf_pull.py --file ../media/file
 
+      - name: Brief perf pour l'édito (déterministe, sans token)
+        working-directory: stathisto
+        run: python3 tools/perf_brief.py
+
       - name: Write-back stats.json + history.jsonl dans stathisto
         working-directory: stathisto
         run: |
@@ -67,7 +71,7 @@ jobs:
           # On stage AVANT de comparer : `git diff` seul ignore les fichiers non suivis,
           # or au tout premier run stats.json et history.jsonl sont nouveaux. Le job
           # passait alors au vert en annonçant « rien à committer » — indéfiniment.
-          git add pipeline/perf/stats.json pipeline/perf/history.jsonl
+          git add pipeline/perf/stats.json pipeline/perf/history.jsonl pipeline/perf/brief-edito.md
           if git diff --cached --quiet -- pipeline/perf; then
             echo "Aucun changement d'insights — rien à committer."
             exit 0
