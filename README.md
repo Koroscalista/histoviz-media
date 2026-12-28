@@ -23,11 +23,21 @@ La file est le dossier `file/`, au **format Bloc 1** (`stathisto/pipeline/README
 Rappel côté publisher : [`docs/FORMAT.md`](docs/FORMAT.md).
 L'`IG business user id` (non secret) est dans `config.json`.
 
+## TikTok, par Buffer
+
+`src/buffer.mjs` (workflow `tiktok`) confie à Buffer les vidéos `programmé` des prochaines 48 h ;
+Buffer les publie à `post_at`. Une date déplacée ou un item bloqué est répercuté au run suivant.
+État et liens : `diffusion/tiktok.json`. Texte : `caption_tiktok` s'il existe, sinon la première
+ligne de `caption` et ses 5 premiers hashtags. Compte attendu : `tiktok.compte` dans `config.json`.
+Une vidéo manquée (date passée) n'est jamais rattrapée. État « incertain » : regarder dans Buffer,
+puis effacer l'entrée si le post n'y est pas. Essais, sans réseau : `node tests/buffer.mjs`.
+
 ## Secrets à configurer (une fois)
 
 | Nom | Type | Contenu |
 |---|---|---|
 | `IG_ACCESS_TOKEN` | secret | Token Instagram longue durée (60 j). **Collé par Alexis**, jamais dans le repo/chat. |
+| `BUFFER_API_KEY` | secret | Clé Buffer du compte HistoViz, droits posts, comptes et fichiers (`assets:read` et `assets:write`). **Collée par Alexis.** |
 | `GH_PAT_SECRETS` | secret | PAT fine-grained, repo `histoviz-media`, permission **Secrets: Read and write**. Permet au job de refresh de réécrire `IG_ACCESS_TOKEN`. |
 
 ```bash
