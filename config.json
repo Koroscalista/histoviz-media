@@ -11,5 +11,6 @@
     "normale": { "debut": 17, "fin": 21 },
     "actu": { "debut": 12, "fin": 21 }
   },
-  "tiktok": { "compte": "histoviz", "horizon_heures": 48 }
+  "tiktok": { "compte": "histoviz", "horizon_heures": 48 },
+  "youtube": { "compte": "HistoViz", "horizon_heures": 48 }
 }

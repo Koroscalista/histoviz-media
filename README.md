@@ -23,12 +23,14 @@ La file est le dossier `file/`, au **format Bloc 1** (`stathisto/pipeline/README
 Rappel côté publisher : [`docs/FORMAT.md`](docs/FORMAT.md).
 L'`IG business user id` (non secret) est dans `config.json`.
 
-## TikTok, par Buffer
+## TikTok et YouTube, par Buffer
 
 `src/buffer.mjs` (workflow `tiktok`) confie à Buffer les vidéos `programmé` des prochaines 48 h ;
 Buffer les publie à `post_at`. Une date déplacée ou un item bloqué est répercuté au run suivant.
-État et liens : `diffusion/tiktok.json`. Texte : `caption_tiktok` s'il existe, sinon la première
-ligne de `caption` et ses 5 premiers hashtags. Compte attendu : `tiktok.compte` dans `config.json`.
+État et liens : `diffusion/tiktok.json` et `diffusion/youtube.json`. Texte TikTok : `caption_tiktok` s'il existe, sinon la première
+ligne de `caption` et ses 5 premiers hashtags. YouTube (Short public) : titre =
+`titre_youtube` ou la première ligne de `caption`, description = `caption` entière. Comptes attendus :
+`tiktok.compte` et `youtube.compte` dans `config.json` ; retirer un bloc arrête ce réseau.
 Une vidéo manquée (date passée) n'est jamais rattrapée. État « incertain » : regarder dans Buffer,
 puis effacer l'entrée si le post n'y est pas. Essais, sans réseau : `node tests/buffer.mjs`.
 

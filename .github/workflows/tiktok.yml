@@ -1,6 +1,6 @@
 name: tiktok
 
-# Confie à Buffer les vidéos TikTok des prochaines 48 h (src/buffer.mjs). Buffer publie à l'heure
+# Confie à Buffer les vidéos TikTok et YouTube des prochaines 48 h (src/buffer.mjs). Buffer publie à l'heure
 # exacte : les retards du cron GitHub n'ont donc pas d'effet tant qu'un run passe tous les 2 jours.
 on:
   schedule:
