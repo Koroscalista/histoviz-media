@@ -1,7 +1,7 @@
 {
   "slug": "argentina-overtaken",
   "notion_id": 353,
-  "statut": "programmé",
+  "statut": "publié",
   "pilier": 4,
   "format": "filler",
   "type": "trajectoires",
@@ -14,7 +14,11 @@
   "priorite": 0,
   "bloque": null,
   "abandonne": false,
-  "publication": null,
+  "publication": {
+    "media_id": "17965078743295588",
+    "permalink": "https://www.instagram.com/reel/DhidpaWh_hZ/",
+    "published_at": "2026-12-29T16:05:22.957Z"
+  },
   "historique": [
     {
       "statut": "idée",
@@ -35,6 +39,10 @@
     {
       "statut": "programmé",
       "at": "2026-12-22T08:45:13+00:00"
+    },
+    {
+      "statut": "publié",
+      "at": "2026-12-29T16:05:22.957Z"
     }
   ],
   "origine": "evergreen"
