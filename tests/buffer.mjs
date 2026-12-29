@@ -34,6 +34,7 @@ const srv = http.createServer(async (req, res) => {
   else if (q.includes('assets(')) d = { assets: { edges: [{ node: { id: 'a1', status: 'ready' } }] } };
   else if (q.includes('createPost')) {
     if (mode === 'refus') d = { createPost: { message: 'limite' } };
+    else if (mode === 'suspendu') d = { createPost: { message: 'Automatic publishing to YouTube is not available on the Free plan right now.' } };
     else { posts.push(v.i); if (mode === 'coupure') return req.socket.destroy(); d = { createPost: { post: { id: `p${posts.length}` } } }; }
   } else if (q.includes('deletePost')) { retires.push(v.i.id); d = { deletePost: { __typename: 'DeletePostSuccess' } }; }
   else d = { post: { status: statut, externalLink: statut === 'sent' ? 'https://lien' : null, error: statut === 'error' ? { message: 'non' } : null } };
@@ -121,6 +122,12 @@ try {
   await essai('YouTube : titre trop long coupé à 100 signes', async () => {
     reseaux('youtube'); item('a', { caption: 'mot '.repeat(40) }); await lance('synchro');
     assert.ok(posts[0].metadata.youtube.title.length <= 100); assert.match(posts[0].metadata.youtube.title, /mot…$/);
+  });
+  await essai('YouTube suspendu par Buffer : un seul essai, run vert, repart tout seul', async () => {
+    reseaux('youtube'); item('a'); item('b'); mode = 'suspendu';
+    const r = await lance('synchro'); assert.equal(r.code, 0, r.s); assert.match(r.s, /suspendue/);
+    assert.equal(envois, 1); assert.deepEqual(etat('youtube'), {});
+    mode = ''; await lance('synchro'); assert.equal(posts.length, 2);
   });
   await essai('les deux réseaux : un envoi chacun, TikTok sans metadata', async () => {
     reseaux('tiktok', 'youtube'); item('a'); const r = await lance('synchro'); assert.equal(r.code, 0, r.s);

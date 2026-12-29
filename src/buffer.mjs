@@ -50,6 +50,10 @@ function titreYouTube(item) {
   return `${t.slice(0, 99).replace(/\s+\S*$/, '')}…`;
 }
 
+// Depuis fin 2026, Google plafonne les Shorts publiés par Buffer, qui coupe l'envoi automatique sur
+// l'offre gratuite. Ce n'est pas une panne chez nous : on réessaie au run suivant, sans run rouge.
+const SUSPENDU = /not available on the Free plan/i;
+
 const RESEAUX = {
   tiktok: { nom: 'TikTok', texte: texteTikTok, metadata: () => null, apercu: texteTikTok },
   youtube: {
@@ -214,11 +218,20 @@ async function synchroReseau(reseau, entries, dry, tousCanaux) {
     const canal = (await tousCanaux()).find((c) => c.service === reseau && c.name === cfg.compte);
     if (!canal) throw new Error(`compte « ${cfg.compte} » non relié à Buffer (voir « comptes »).`);
     if (canal.isDisconnected || canal.isLocked) throw new Error('compte à reconnecter dans Buffer.');
+    let suspendu = false;
     for (const e of liste) {
       await essayer(e.slug, async () => {
-        await programmer(e, canal, etat, reseau);
+        try { await programmer(e, canal, etat, reseau); } catch (err) {
+          if (!SUSPENDU.test(err.message)) throw err;
+          suspendu = true;
+          return;
+        }
         log(`→ ${e.slug} programmé sur ${nom} @ ${e.item.post_at}`);
       });
+      if (suspendu) {
+        log(`::warning::${nom} : publication automatique suspendue par Buffer sur l'offre gratuite, nouvel essai au prochain run.`);
+        break;
+      }
     }
   }
   log(`${nom} : ${liste.length} vidéo(s) à transmettre, ${echecs} échec(s).`);

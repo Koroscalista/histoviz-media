@@ -31,6 +31,7 @@ Buffer les publie à `post_at`. Une date déplacée ou un item bloqué est répe
 ligne de `caption` et ses 5 premiers hashtags. YouTube (Short public) : titre =
 `titre_youtube` ou la première ligne de `caption`, description = `caption` entière. Comptes attendus :
 `tiktok.compte` et `youtube.compte` dans `config.json` ; retirer un bloc arrête ce réseau.
+Si Buffer suspend YouTube sur l'offre gratuite (cas du 29/12/2026), le run avertit et réessaie seul.
 Une vidéo manquée (date passée) n'est jamais rattrapée. État « incertain » : regarder dans Buffer,
 puis effacer l'entrée si le post n'y est pas. Essais, sans réseau : `node tests/buffer.mjs`.
 
