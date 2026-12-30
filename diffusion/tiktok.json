@@ -6,13 +6,19 @@
     "lien": "https://tiktok.com/@histoviz/video/7724756822002863393"
   },
   "davis-cup-titles": {
-    "etat": "programmee",
+    "etat": "publiee",
     "post_at": "2026-12-30T17:00:00+01:00",
-    "buffer_id": "6b33a11820d34eac64829fd1"
+    "buffer_id": "6b33a11820d34eac64829fd1",
+    "lien": "https://tiktok.com/@histoviz/video/7725128863902125351"
   },
   "the-atoms-power": {
     "etat": "programmee",
     "post_at": "2026-12-31T17:00:00+01:00",
     "buffer_id": "6b33e7db8c7ad6599fd9492f"
+  },
+  "fr-cigarettes": {
+    "etat": "programmee",
+    "post_at": "2027-01-01T17:00:00+01:00",
+    "buffer_id": "6b3573281ce30ac4b71e5ac1"
   }
 }
